@@ -7,12 +7,11 @@
 
 ## Ссылка на сайт
 
-
-[ ]
+[https://bogdanasev.github.io/VOLTJUMP/ ]
 
 ## Скриншот
 
-![Главная страница](images/screenshot.png)
+![Главная страница](images/SNIMOK.png)
 
 
 ## Автор
